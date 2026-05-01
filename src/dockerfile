@@ -1,0 +1,7 @@
+FROM php:8.2-apache
+
+COPY . /var/www/html/
+
+COPY form.php /var/www/html/
+
+COPY confirm.php /var/www/html/
