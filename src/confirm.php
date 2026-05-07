@@ -70,8 +70,8 @@
             echo "<p>電話番号は半角数字とハイフンのみ使用できます。</p>";
         } elseif (!filter_var($email,FILTER_VALIDATE_EMAIL)){
             echo "<p>メールアドレスの形式が正しくありません。</p>";
-        } elseif (!preg_match("/^[ぁ-んァ-ヴー-龠a-zA-Z0-9]+$/u",$name)){
-            echo "<p>名前は名前はひらがな、カタカナ、漢字、英字のみ使用できます。</p>";
+        } elseif (!preg_match("/^[ぁ-んァ-ヴー-龠a-zA-Z0-9]+$/u",$address)){
+            echo "<p>住所は名前はひらがな、カタカナ、漢字、英字のみ使用できます。</p>";
         } else {
             echo "<p>名前：".htmlspecialchars($name, ENT_QUOTES, 'UTF-8')."</p>";
             echo "<p>年齢：".htmlspecialchars($age, ENT_QUOTES, 'UTF-8')."</p>";
